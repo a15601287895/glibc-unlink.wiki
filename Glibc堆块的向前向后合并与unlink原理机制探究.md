@@ -1,4 +1,4 @@
-原文链接：https://bbs.ichunqiu.com/thread-46614-1-1.html?from=snew
+原文地址：https://bbs.ichunqiu.com/thread-46614-1-1.html?from=snew
 
 玩pwn有一段时间了，最近有点生疏了，调起来都不顺手了，所以读读malloc源码回炉一点一点总结反思下。
 
@@ -139,7 +139,7 @@ ps:p是指向chunk的指针。
 
   这里配上一张CTFwiki的图:
 
-![](https://img-blog.csdnimg.cn/20190612160307405.png)
+![](https://img-blog.csdnimg.cn/20190616094227695.png)
 
 - **接下来的代码其实是对largechunk的一系列检测和处理机制，这里可以不用管**,一般实战利用的时候都是对smallchunk进行利用的。
 
